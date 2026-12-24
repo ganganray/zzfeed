@@ -8,7 +8,7 @@
 
 不想立刻部署？可以直接打开在线 Demo（**纯浏览器本地模式**，数据仅存储在你的浏览器中，与任何私有部署完全独立）：
 
-- 演示地址：`https://<your-github-username>.github.io/zzfeed/`（部署 GitHub Pages 后替换为你的实际链接）
+- 演示地址：[https://ganganray.github.io/zzfeed/](https://ganganray.github.io/zzfeed/)
 - 支持一键加载虚构演示数据（宝宝“小豆包”的 12 天示例记录）直观体验全部功能；也可清空后自用，或随时导出 JSON 导入到自托管服务端。
 
 ## 核心特性
@@ -41,7 +41,7 @@ docker compose up -d --build
 
 打开 `http://127.0.0.1:8000/`（局域网其他手机访问 `http://<宿主机 IP>:8000/`）。数据默认持久化在 `./data/feeding.json`。
 
-> 如需直接拉取预构建多架构镜像（`linux/amd64` / `linux/arm64`），发布版本 tag 后可使用 `ghcr.io/<your-github-username>/zzfeed:latest`。
+> 如需直接拉取预构建多架构镜像（`linux/amd64` / `linux/arm64`），发布版本 tag 后可使用 `ghcr.io/ganganray/zzfeed:latest`。
 > Linux 宿主机如提前手动创建了 `./data`，请确保 uid `1000` 有读写权限（`chown -R 1000:1000 data`）。
 
 ### 方式三：Python 3 直接运行（零依赖）

@@ -34,7 +34,7 @@ const MAINTAIN_DOSE = {
   tofu: '15–20g', sesame: '1/2 茶匙（温水稀释）', noodle: '10g 干面',
 };
 const MAX_IMPORT_FILE_BYTES = 2 * 1024 * 1024;
-const PROJECT_URL = 'https://github.com/zzfeed/zzfeed';
+const PROJECT_URL = 'https://github.com/ganganray/zzfeed';
 
 let store = null;
 
