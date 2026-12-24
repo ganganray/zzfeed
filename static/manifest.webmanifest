@@ -1,0 +1,19 @@
+{
+  "name": "zzfeed 宝宝辅食",
+  "short_name": "zzfeed",
+  "description": "家庭辅食计划与喂养记录工具，区分系统建议、家长计划与实际记录。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3ec",
+  "theme_color": "#f7f3ec",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

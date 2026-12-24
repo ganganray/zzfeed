@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f3ec">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="zzfeed">
+  <title>zzfeed · 宝宝辅食</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div id="modeBanner" class="mode-banner hidden" role="region" aria-label="运行模式提示"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">🥣</span>
+      <div>
+        <h1 id="title">宝宝辅食</h1>
+        <p id="subtitle" class="muted">辅食计划与喂养记录</p>
+      </div>
+    </div>
+    <div class="datebar" id="datebar">
+      <button type="button" class="week-nav" id="prevWeek" aria-label="上一周">‹</button>
+      <div class="week-strip" id="weekStrip" role="group" aria-label="本周日期"></div>
+      <button type="button" class="week-nav" id="nextWeek" aria-label="下一周">›</button>
+      <button type="button" class="cal-btn" id="calToggle" aria-label="展开月历" aria-expanded="false"></button>
+      <button type="button" class="chip small today-btn" id="todayBtn">回到今天</button>
+    </div>
+  </header>
+
+  <nav class="tabs" id="navTabs" role="tablist">
+    <button type="button" role="tab" data-tab="today" class="tab active">今日</button>
+    <button type="button" role="tab" data-tab="history" class="tab">记录</button>
+    <button type="button" role="tab" data-tab="progress" class="tab">计划</button>
+    <button type="button" role="tab" data-tab="library" class="tab">食材库</button>
+    <button type="button" role="tab" data-tab="settings" class="tab">设置</button>
+  </nav>
+
+  <main id="app">
+    <p class="muted center">加载中…</p>
+  </main>
+
+  <div id="calOverlay" class="cal-overlay hidden" role="dialog" aria-modal="true" aria-label="选择日期"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+services:
+  zzfeed:
+    build: .
+    container_name: zzfeed
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - ZZFEED_HOST=0.0.0.0
+      - ZZFEED_PORT=8000
+      # 如需开启家庭口令登录保护（至少 8 位），取消下一行注释并修改：
+      # - ZZFEED_ACCESS_PASSWORD=change-me-to-a-strong-passphrase
+      # 如需挂载外置自定义食谱模板，取消下一行注释：
+      # - ZZFEED_PLAN_FILE=/app/data/custom-plan.json
+    volumes:
+      - ./data:/app/data

@@ -1,0 +1,19 @@
+# 可选：搭配 Nginx Proxy Manager（或同网络反向代理）部署示例
+# 使用前请确保外部 nginx 网络已存在，并复制 .env.example 为 .env 后按需配置。
+# 建议在公网场景下配置 ZZFEED_ACCESS_PASSWORD（≥8 位）与 HTTPS（ZZFEED_COOKIE_SECURE=1）。
+
+services:
+  zzfeed:
+    build: .
+    container_name: zzfeed
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    networks:
+      - nginx
+
+networks:
+  nginx:
+    external: true
