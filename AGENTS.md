@@ -48,7 +48,7 @@ These rules apply to **every** AI coding agent working in `zzfeed`, across both 
 
 This project intentionally separates private household iteration from public open-source releases:
 
-- **`family` branch (Private Gitea `origin` ONLY)**:
+- **`family` branch (Private Forgejo `origin` ONLY)**:
   - Used for rapid, household-specific experimentation and daily home use.
   - Agents working on `family` may implement features tailored to the household without premature generalization, **but must still obey Sections 1–3** (zero dependencies, safe DOM, three-layer data separation, relative paths, no real personal data committed).
   - **NEVER** push `family`, `archive/*`, or any private branch to the public `github` remote.
